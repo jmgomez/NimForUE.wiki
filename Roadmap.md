@@ -90,9 +90,10 @@
     - [ ] Make builds work on Android 
 - [x] Non editor builds should be statically linked
 - [ ] Automatize non editor builds
-
+- [x] Support reflected interfaces (UInterfaces) in uClasses
 - [x] Inheritance in UStrucs. 
 - [x] Virtual Functions support on UObjects. At this point, the C++ integration will be complete and you will be able to do anything that you can do in C++.
+- [ ] Support for multiple inheritance in uClasses so C++ interfaces can be implemented.
 - [ ] Explore NimVM integration. No comp time for small changes/Runtime code execution
 - [ ] Improve Debugger
   - [x] Keep the debugger hook after hot reloading
