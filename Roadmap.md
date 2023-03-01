@@ -101,7 +101,7 @@
 - [ ] Test Nim code that consumes Unreal Code without starting the editor. 
 - [ ] REPL
 - [ ] Editor Extension for auto completation on the DSL
-- [ ] NUE module system
+- [x] NUE module system
 
 
 
