@@ -99,7 +99,7 @@
   - [x] Keep the debugger hook after hot reloading
   - [ ] Research if it's possible to have a better mapping on the Nim types.
 - [ ] Test Nim code that consumes Unreal Code without starting the editor. 
-- [x] ~REPL~ Scratchpad file with automatic hot reload,
+- [x] ~REPL~ Scratchpad file with automatic hot reload.
 - [ ] Editor Extension for auto completation on the DSL
 - [x] NUE module system
 
