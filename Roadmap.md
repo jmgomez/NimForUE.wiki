@@ -87,9 +87,9 @@
     - [x] Make builds work on Windows 
     - [x] Make builds work on MacOS 
     - [x] Make builds work ok iOS
-    - [ ] Make builds work on Android 
+    - [x] Make builds work on Android/VR Mobile Devices like Oculus Quest 
 - [x] Non editor builds should be statically linked
-- [x] Automatize non editor builds
+- [x] Automatise non editor builds
 - [x] Support reflected interfaces (UInterfaces) in uClasses
 - [x] Inheritance in UStrucs. 
 - [x] Virtual Functions support on UObjects. At this point, the C++ integration will be complete and you will be able to do anything that you can do in C++.
